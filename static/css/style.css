@@ -135,7 +135,7 @@ html[data-theme="light"] .icon-sun { display: none; }
 .hero-photo { flex-shrink: 0; }
 .hero-photo img {
   width: 230px; height: 230px; object-fit: cover; border-radius: 50%;
-  border: 5px solid var(--accent);
+  /* Photo ke andar violet ring pehle se hai, isliye alag border nahi */
   box-shadow: 0 0 0 6px rgba(99, 102, 241, 0.15), var(--shadow);
 }
 
